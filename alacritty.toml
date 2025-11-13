@@ -36,5 +36,5 @@ y = 2
 [terminal]
 
 [terminal.shell]
-args = ["-l", "-c", "tmux attach || tmux"]
+args = ["-l", "-c", "tmux new-session"]
 program = "/usr/bin/zsh"
