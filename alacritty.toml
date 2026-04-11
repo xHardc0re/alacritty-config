@@ -1,6 +1,6 @@
 [general]
 import = [
-    "~/.config/alacritty/themes/gruvbox_dark.toml"
+    "C:/Users/Kwsta/AppData/Roaming/alacritty/themes/gruvbox_dark.toml"
 ]
 
 [cursor.style]
@@ -32,9 +32,3 @@ style = "Regular"
 [font.offset]
 x = 0
 y = 2
-
-[terminal]
-
-[terminal.shell]
-args = ["-l", "-c", "tmux new-session"]
-program = "/usr/bin/zsh"
